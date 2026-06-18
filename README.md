@@ -28,7 +28,7 @@ The following **optional** features are implemented:
 
 Here's a walkthrough of implemented required features:
 
-<img src='https://i.imgur.com/jY5OqoV.gif' title='Video Walkthrough' width='' alt='Video Walkthrough' />
+![Video Walkthrough](walkthrough.gif)
 
 GIF created with ...  ScreenToGif
 
