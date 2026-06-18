@@ -1,8 +1,8 @@
-# WEB103 Project 1 - *Coffee Compass*
+# WEB103 Project 2 - *Name of App Here*
 
 Submitted by: **Omar Alim Mohamed**
 
-About this web app: **Coffee Compass is a listicle-style web app that lets you browse coffee types — Espresso, Cappuccino, Latte, Americano, Mocha, and Cold Brew. Each coffee is displayed as a card with its flavor and aroma, and clicking one opens a dedicated detail page showing its full profile including acidity, aftertaste, and sweetness.**
+About this web app: **Coffee Compass is a listicle-style web app that lets you browse coffee types — Espresso, Cappuccino, Latte, Americano, Mocha, and Cold Brew. Each coffee is displayed as a card with its flavor and aroma, and clicking one opens a dedicated detail page showing its full profile including acidity, aftertaste, and sweetness. Coffee data is stored in and retrieved from a Render-hosted PostgreSQL database via an Express REST API**
 
 Time spent: **4** hours
 
@@ -11,18 +11,15 @@ Time spent: **4** hours
 The following **required** functionality is completed:
 
 <!-- Make sure to check off completed functionality below -->
-- [x] **The web app uses only HTML, CSS, and JavaScript without a frontend framework**
-- [x] **The web app displays a title**
-- [x] **The web app displays at least five unique list items, each with at least three displayed attributes (such as title, text, and image)**
-- [x] **The user can click on each item in the list to see a detailed view of it, including all database fields**
-  - [x] **Each detail view should be a unique endpoint, such as as `localhost:3000/bosses/crystalguardian` and `localhost:3000/mantislords`**
-  - [X] *Note: When showing this feature in the video walkthrough, please show the unique URL for each detailed view. We will not be able to give points if we cannot see the implementation* 
-- [x] **The web app serves an appropriate 404 page when no matching route is defined**
-- [x] **The web app is styled using Picocss**
+- [X] **The web app uses only HTML, CSS, and JavaScript without a frontend framework**
+- [X] **The web app is connected to a PostgreSQL database, with an appropriately structured database table for the list items**
+  - [X] **NOTE: Your walkthrough added to the README must include a view of your Render dashboard demonstrating that your Postgres database is available**
+  - [X]  **NOTE: Your walkthrough added to the README must include a demonstration of your table contents. Use the psql command 'SELECT * FROM tablename;' to display your table contents.**
+
 
 The following **optional** features are implemented:
 
-- [x] The web app displays items in a unique format, such as cards rather than lists or animated list items
+- [ ] The user can search for items by a specific attribute
 
 ## Video Walkthrough
 
@@ -30,7 +27,16 @@ Here's a walkthrough of implemented required features:
 
 ![Video Walkthrough](walkthrough.gif)
 
+<!-- Replace this with whatever GIF tool you used! -->
 GIF created with ...  ScreenToGif
+<!-- Recommended tools:
+[Kap](https://getkap.co/) for macOS
+[ScreenToGif](https://www.screentogif.com/) for Windows
+[peek](https://github.com/phw/peek) for Linux. -->
+
+## Notes
+
+Describe any challenges encountered while building the app or any additional context you'd like to add.
 
 ## License
 
